@@ -317,207 +317,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "LED"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Light emitting diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "LED diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LED_0_1"
-				(polyline
-					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "LED_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -651,174 +450,6 @@
 						(effects
 							(font
 								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:R_Potentiometer_Small"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "RV"
-				(at -4.445 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R_Potentiometer_Small"
-				(at -2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Potentiometer"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "resistor variable"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Potentiometer*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_Potentiometer_Small_0_1"
-				(rectangle
-					(start 0.762 1.8034)
-					(end -0.762 -1.8034)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.889 0) (xy 0.635 0) (xy 1.651 0.381) (xy 1.651 -0.381) (xy 0.635 0) (xy 0.889 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "R_Potentiometer_Small_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 0.635)
-					(name "1"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 0.9906)
-					(name "2"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 0.635)
-					(name "3"
-						(effects
-							(font
-								(size 0.635 0.635)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0.635 0.635)
 							)
 						)
 					)
@@ -1979,145 +1610,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+5V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -2233,6 +1725,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "i"
 		(exclude_from_sim no)
@@ -2254,22 +1861,28 @@
 		(uuid "0947bf53-5619-4cea-aa85-c398cb0c749c")
 	)
 	(junction
+		(at 88.9 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c348e74-f4b8-449a-8bca-4bd7610422e8")
+	)
+	(junction
+		(at 41.91 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0d673bf0-e3ac-4458-9ab8-fd87037d01a4")
+	)
+	(junction
 		(at 52.07 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1316a385-4a22-4161-90b1-104692178954")
 	)
 	(junction
-		(at 237.49 85.09)
+		(at 246.38 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1a615e45-6bcb-4e7d-b1e4-c8d27ae578ce")
-	)
-	(junction
-		(at 219.71 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1cb9bc8a-1dcb-457e-acd0-7ae0bd77a55a")
+		(uuid "2561b50e-dbb0-4154-9eaf-fda33487df0d")
 	)
 	(junction
 		(at 71.12 69.85)
@@ -2302,28 +1915,96 @@
 		(uuid "4ad82861-7bf0-4c06-bb8d-4cf3c0524e55")
 	)
 	(junction
-		(at 50.8 96.52)
+		(at 99.06 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8c954608-6d5c-40c9-a7c4-76d2a07a05bb")
+		(uuid "5f867a76-673f-4449-a2cb-6887f09b400d")
 	)
 	(junction
-		(at 199.39 97.79)
+		(at 256.54 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "900dfdb0-819c-46fe-af16-2709e27acc6e")
+		(uuid "793cb521-fff4-48c8-a8f6-30562c10ee7d")
 	)
 	(junction
-		(at 88.9 83.82)
+		(at 237.49 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a50a56b8-51ab-493f-a1ef-badaf1d0d152")
+		(uuid "7c50eaac-6b95-4e63-af79-4727ae068059")
+	)
+	(junction
+		(at 111.76 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87ff89b4-ef9c-466b-b509-f71fcb91ea85")
+	)
+	(junction
+		(at 71.12 52.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e0f0ea6-ba40-485f-8b80-80786ded1f51")
+	)
+	(junction
+		(at 219.71 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af0b8817-6ea5-46e2-904c-b299ff860a37")
+	)
+	(junction
+		(at 71.12 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1ea6cfb-de55-420e-8cbe-f274dc5986a8")
 	)
 	(junction
 		(at 71.12 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "eddd7f28-d55e-4f9f-a400-2576e6500945")
+		(uuid "b5a89c62-237c-4c78-97e1-6d28ad1ce5d6")
+	)
+	(junction
+		(at 190.5 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c15b9aab-9fe7-4a27-9631-bc8e8abd9251")
+	)
+	(junction
+		(at 219.71 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8c9647d-ebad-4745-bd8b-718ddba3f951")
+	)
+	(no_connect
+		(at 204.47 120.65)
+		(uuid "56701080-dc94-470e-83cd-a75ac2ac3321")
+	)
+	(no_connect
+		(at 73.66 129.54)
+		(uuid "7c3836f7-d9cf-4f8c-8549-08e27c496a7b")
+	)
+	(no_connect
+		(at 55.88 121.92)
+		(uuid "81f877fc-0b65-477b-8f0a-8835743d3868")
+	)
+	(no_connect
+		(at 204.47 123.19)
+		(uuid "832e9f1c-9110-4124-a84d-84d21f567871")
+	)
+	(no_connect
+		(at 55.88 114.3)
+		(uuid "8f711785-443a-40c6-8d2d-4cd0c526a050")
+	)
+	(no_connect
+		(at 204.47 115.57)
+		(uuid "a0bbfb0b-e68f-49b3-a66d-2a3c058784d4")
+	)
+	(no_connect
+		(at 222.25 130.81)
+		(uuid "b53068f5-d7ac-41e7-af58-cdf4a0033331")
+	)
+	(no_connect
+		(at 55.88 119.38)
+		(uuid "f1fa8d00-028e-42e9-b3fd-7952e2f0488b")
 	)
 	(wire
 		(pts
@@ -2337,7 +2018,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 93.98) (xy 35.56 93.98)
+			(xy 55.88 96.52) (xy 48.26 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2347,7 +2028,47 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 90.17) (xy 254 90.17)
+			(xy 41.91 111.76) (xy 55.88 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "026fea7f-e3c3-4613-adff-ec700c8719b8")
+	)
+	(wire
+		(pts
+			(xy 92.71 110.49) (xy 86.36 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "033137d0-72cb-4a6b-8300-f40571bf8973")
+	)
+	(wire
+		(pts
+			(xy 71.12 52.07) (xy 71.12 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "034d60d6-2b68-447c-a366-0e732e3197b4")
+	)
+	(wire
+		(pts
+			(xy 92.71 114.3) (xy 92.71 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0491dcd6-222c-4129-9395-d584fe0af4cd")
+	)
+	(wire
+		(pts
+			(xy 234.95 90.17) (xy 256.54 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2357,27 +2078,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 111.76) (xy 92.71 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08f77efe-cf39-4109-9d6a-a0fa23f998eb")
-	)
-	(wire
-		(pts
-			(xy 191.77 95.25) (xy 184.15 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a27995d-6946-4748-9027-e55924e430d9")
-	)
-	(wire
-		(pts
-			(xy 190.5 107.95) (xy 194.31 107.95)
+			(xy 190.5 107.95) (xy 204.47 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2397,13 +2098,33 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 111.76) (xy 45.72 111.76)
+			(xy 86.36 114.3) (xy 92.71 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "101d680e-ccf3-417e-9ccc-df292cbb749c")
+		(uuid "112a09b6-6318-485a-9bba-707422c20f94")
+	)
+	(wire
+		(pts
+			(xy 71.12 58.42) (xy 71.12 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1571ef8a-1577-45d7-8cec-ee93510b3540")
+	)
+	(wire
+		(pts
+			(xy 234.95 107.95) (xy 237.49 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16700cbe-9dca-4bb5-8d14-106cae6ecad5")
 	)
 	(wire
 		(pts
@@ -2417,7 +2138,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 83.82) (xy 88.9 83.82)
+			(xy 99.06 83.82) (xy 99.06 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2434,26 +2155,6 @@
 			(type default)
 		)
 		(uuid "19dcc9f6-88ae-4840-b3e5-44d489743b7c")
-	)
-	(wire
-		(pts
-			(xy 139.7 93.98) (xy 157.48 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bfa5394-61d9-425c-ad0d-79328b25744a")
-	)
-	(wire
-		(pts
-			(xy 184.15 100.33) (xy 199.39 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c023f71-8526-4c09-bbb3-f75b4b163495")
 	)
 	(wire
 		(pts
@@ -2487,73 +2188,73 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 106.68) (xy 86.36 106.68)
+			(xy 237.49 107.95) (xy 237.49 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2a7f9482-e8da-497a-93bf-ebb048f3c0cb")
+		(uuid "1f10f595-8084-42c9-9d9d-40c7d95c36e6")
 	)
 	(wire
 		(pts
-			(xy 201.93 107.95) (xy 204.47 107.95)
+			(xy 99.06 83.82) (xy 102.87 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2be362fc-2455-4112-9981-5ab9f36ca1a9")
+		(uuid "24697e9a-1cc3-421a-bc3b-615b5bf8f9bf")
 	)
 	(wire
 		(pts
-			(xy 30.48 127) (xy 30.48 129.54)
+			(xy 219.71 59.69) (xy 219.71 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2d8cb2dd-3032-4573-a95c-0628adf08dbd")
+		(uuid "2583c01e-aeb7-4ecf-8675-d31210283c76")
 	)
 	(wire
 		(pts
-			(xy 256.54 92.71) (xy 256.54 93.98)
+			(xy 193.04 113.03) (xy 204.47 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29525eb9-3503-4cf3-83c0-094ec5778623")
+	)
+	(wire
+		(pts
+			(xy 177.8 97.79) (xy 204.47 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e4ec3bc-cd25-4fd2-9cc6-5e2863919edb")
+	)
+	(wire
+		(pts
+			(xy 82.55 58.42) (xy 88.9 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32396637-abeb-4beb-9218-d97d58c4c1e8")
+	)
+	(wire
+		(pts
+			(xy 256.54 97.79) (xy 256.54 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "33055dca-8490-4c31-a804-c533adcfadbc")
-	)
-	(wire
-		(pts
-			(xy 190.5 113.03) (xy 194.31 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "335cb593-c14d-460f-beba-f04c7e280f32")
-	)
-	(wire
-		(pts
-			(xy 139.7 111.76) (xy 157.48 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "338a980a-787e-45c0-8e32-97d9dee1442f")
-	)
-	(wire
-		(pts
-			(xy 201.93 113.03) (xy 204.47 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "343174aa-c55b-4bb9-bdee-0c83cc97136e")
 	)
 	(wire
 		(pts
@@ -2577,36 +2278,6 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 85.09) (xy 238.76 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ecba1fa-9245-47f9-a287-228f83facbbc")
-	)
-	(wire
-		(pts
-			(xy 139.7 120.65) (xy 157.48 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ef6968f-c106-4d07-8ed9-ea5364a6f727")
-	)
-	(wire
-		(pts
-			(xy 50.8 93.98) (xy 50.8 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f465c43-f041-44f2-a0ef-a48972e54a32")
-	)
-	(wire
-		(pts
 			(xy 241.3 115.57) (xy 234.95 115.57)
 		)
 		(stroke
@@ -2617,13 +2288,13 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 111.76) (xy 86.36 111.76)
+			(xy 99.06 83.82) (xy 86.36 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "41b1fe47-83bc-45a1-b195-957b8545fc91")
+		(uuid "4258ce33-bba2-4aa3-a3c6-0d248acf6850")
 	)
 	(wire
 		(pts
@@ -2637,13 +2308,13 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 95.25) (xy 199.39 97.79)
+			(xy 219.71 59.69) (xy 226.06 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "46ddd782-19aa-49b0-9b48-26c2de8aaf03")
+		(uuid "49fc3656-6ce7-46d4-a358-c1a47361b376")
 	)
 	(wire
 		(pts
@@ -2657,113 +2328,13 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 104.14) (xy 86.36 104.14)
+			(xy 248.92 86.36) (xy 246.38 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4ca88bf5-9f80-4062-820b-ca7f40fb545c")
-	)
-	(wire
-		(pts
-			(xy 189.23 76.2) (xy 189.23 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ec4bf24-85c8-4e16-9425-6bbc76d898b7")
-	)
-	(wire
-		(pts
-			(xy 179.07 120.65) (xy 180.34 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ecfe6c8-9c5a-42bf-8df2-3f08e9692d06")
-	)
-	(wire
-		(pts
-			(xy 88.9 83.82) (xy 90.17 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "579c1bda-b284-4dc2-b374-ca8c9cae8c5a")
-	)
-	(wire
-		(pts
-			(xy 53.34 106.68) (xy 55.88 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "598aef4e-56b4-43d2-8215-6e58d6ee1c06")
-	)
-	(wire
-		(pts
-			(xy 241.3 107.95) (xy 241.3 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d7976ac-760d-4183-92a1-9fca3700c5b2")
-	)
-	(wire
-		(pts
-			(xy 191.77 92.71) (xy 204.47 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d954d7b-e03e-4e2b-9843-a0db6deacafc")
-	)
-	(wire
-		(pts
-			(xy 256.54 86.36) (xy 256.54 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e9dea2b-4f67-48b4-9936-45de64d807d2")
-	)
-	(wire
-		(pts
-			(xy 179.07 128.27) (xy 179.07 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5f95e100-1be0-4817-ba27-5f3dec25814a")
-	)
-	(wire
-		(pts
-			(xy 243.84 85.09) (xy 245.11 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6211fb84-d755-4542-950b-c57628dbb780")
-	)
-	(wire
-		(pts
-			(xy 241.3 105.41) (xy 241.3 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "623cd143-6d7f-48f6-b7d8-3b81d303f95b")
+		(uuid "51a4de15-1126-4e6e-b7fe-b7590b45437f")
 	)
 	(wire
 		(pts
@@ -2787,6 +2358,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 109.22) (xy 241.3 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6461a645-f2e8-4e02-83f3-84b10973f711")
+	)
+	(wire
+		(pts
 			(xy 203.2 71.12) (xy 199.39 71.12)
 		)
 		(stroke
@@ -2807,43 +2388,13 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 114.3) (xy 55.88 114.3)
+			(xy 41.91 102.87) (xy 41.91 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "66e6744a-1e91-4ec2-ad1e-4f938cbbed4f")
-	)
-	(wire
-		(pts
-			(xy 139.7 86.36) (xy 157.48 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a58673f-ee09-4420-9618-f66f19a508e3")
-	)
-	(wire
-		(pts
-			(xy 203.2 118.11) (xy 203.2 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d15e0f6-1b79-4577-b5a2-5d3d2450009e")
-	)
-	(wire
-		(pts
-			(xy 157.48 115.57) (xy 139.7 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ed06a36-fffb-44cb-9add-7fd2efc6015e")
+		(uuid "6b4279c1-a9d1-41d7-af39-643804cbe490")
 	)
 	(wire
 		(pts
@@ -2854,16 +2405,6 @@
 			(type default)
 		)
 		(uuid "6ffe9352-6a9c-4fe7-833d-581f8076db89")
-	)
-	(wire
-		(pts
-			(xy 139.7 88.9) (xy 157.48 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70033024-9bdc-431d-a0b6-36e6df6350be")
 	)
 	(wire
 		(pts
@@ -2887,16 +2428,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 114.3) (xy 92.71 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7412ece4-5b2f-41bb-b956-41556dfdbfbd")
-	)
-	(wire
-		(pts
 			(xy 52.07 104.14) (xy 52.07 102.87)
 		)
 		(stroke
@@ -2907,43 +2438,13 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 121.92) (xy 55.88 121.92)
+			(xy 238.76 105.41) (xy 238.76 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "76be3d99-2310-40c3-8297-9167882a9389")
-	)
-	(wire
-		(pts
-			(xy 39.37 119.38) (xy 55.88 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7789f101-bad1-41d5-90b6-a9e5d6894ea3")
-	)
-	(wire
-		(pts
-			(xy 139.7 101.6) (xy 157.48 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77fd6d39-ae76-4504-94ed-f34b78a408f0")
-	)
-	(wire
-		(pts
-			(xy 139.7 78.74) (xy 157.48 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a6b9b2e-569d-4653-ab81-a0b5f4e3e97a")
+		(uuid "75a80a6b-cbd2-4c2c-a44c-c422cab3174c")
 	)
 	(wire
 		(pts
@@ -2974,36 +2475,6 @@
 			(type default)
 		)
 		(uuid "7f73efa1-9d40-4ac8-b6e5-74b849acb243")
-	)
-	(wire
-		(pts
-			(xy 43.18 91.44) (xy 55.88 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "805095c6-fe74-49d5-bd95-865a5eaabb6f")
-	)
-	(wire
-		(pts
-			(xy 139.7 81.28) (xy 157.48 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80639cd6-de67-4d6c-b5c1-937a0f916646")
-	)
-	(wire
-		(pts
-			(xy 95.25 83.82) (xy 96.52 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8079cec4-69d8-4ee9-b4f7-1e7a47b01cd1")
 	)
 	(wire
 		(pts
@@ -3057,16 +2528,6 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 115.57) (xy 204.47 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "847a927b-61f9-4500-80c5-2a9aec578bf7")
-	)
-	(wire
-		(pts
 			(xy 54.61 69.85) (xy 50.8 69.85)
 		)
 		(stroke
@@ -3077,33 +2538,33 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 97.79) (xy 204.47 97.79)
+			(xy 88.9 58.42) (xy 88.9 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8d020cbb-d7ed-44d6-ab42-a1246470aedb")
+		(uuid "8da1efd3-d065-4e3a-96eb-06870e114f6e")
 	)
 	(wire
 		(pts
-			(xy 40.64 74.93) (xy 40.64 76.2)
+			(xy 205.74 50.8) (xy 205.74 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90815663-7466-4867-b7cf-f08c8f1fad20")
+	)
+	(wire
+		(pts
+			(xy 45.72 49.53) (xy 45.72 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "91f54789-60c3-41aa-b136-c671a138df6c")
-	)
-	(wire
-		(pts
-			(xy 139.7 109.22) (xy 157.48 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95323f08-51ce-4882-97ca-e8be3ca2f2a4")
 	)
 	(wire
 		(pts
@@ -3117,13 +2578,23 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 96.52) (xy 157.48 96.52)
+			(xy 237.49 59.69) (xy 237.49 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9ca20703-a6ff-4288-8763-9c15400b4f3d")
+		(uuid "972c6c8d-0d22-42e4-9a85-e905c2a5b20c")
+	)
+	(wire
+		(pts
+			(xy 90.17 104.14) (xy 90.17 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99b6773f-dbb7-4f48-8194-cbf151102cc7")
 	)
 	(wire
 		(pts
@@ -3157,33 +2628,23 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 83.82) (xy 189.23 82.55)
+			(xy 88.9 106.68) (xy 86.36 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0581f34-7cb1-4443-aa0b-57e9382ad641")
+	)
+	(wire
+		(pts
+			(xy 205.74 59.69) (xy 205.74 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a0908384-4ee9-4668-9fac-37ea3424ba17")
-	)
-	(wire
-		(pts
-			(xy 92.71 114.3) (xy 86.36 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2ee6211-684a-4bbf-b62a-72926aaf7d93")
-	)
-	(wire
-		(pts
-			(xy 189.23 123.19) (xy 204.47 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3a05a51-e93c-405d-adc7-240dbf39a823")
 	)
 	(wire
 		(pts
@@ -3194,6 +2655,36 @@
 			(type default)
 		)
 		(uuid "a6d08f7a-11f1-4c24-8f48-4bdd90b91a0d")
+	)
+	(wire
+		(pts
+			(xy 92.71 105.41) (xy 88.9 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7bfdaac-320c-449d-b30f-50b6ffba5b6c")
+	)
+	(wire
+		(pts
+			(xy 41.91 120.65) (xy 41.91 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8bdc708-4b91-4b0a-92c2-ef3e6b439f41")
+	)
+	(wire
+		(pts
+			(xy 234.95 85.09) (xy 246.38 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa25b9b7-cfde-451a-8825-e2c6436a4903")
 	)
 	(wire
 		(pts
@@ -3217,7 +2708,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 106.68) (xy 45.72 106.68)
+			(xy 41.91 106.68) (xy 55.88 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3227,13 +2718,23 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 111.76) (xy 55.88 111.76)
+			(xy 110.49 83.82) (xy 111.76 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "afd13fc5-7ee7-4076-9dce-be49c9be06e6")
+		(uuid "ac1d982e-8467-4688-b95f-20a15b47554b")
+	)
+	(wire
+		(pts
+			(xy 193.04 116.84) (xy 193.04 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad61cda8-44d9-4ea7-98a1-b2ec3a399818")
 	)
 	(wire
 		(pts
@@ -3257,27 +2758,17 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 118.11) (xy 203.2 118.11)
+			(xy 86.36 110.49) (xy 86.36 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b645763d-52c1-40cf-a3be-9b1a600776f0")
+		(uuid "b82bbac5-e323-4bda-b827-9422453018a8")
 	)
 	(wire
 		(pts
-			(xy 234.95 85.09) (xy 237.49 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb3d2b16-56d4-4e72-992a-44d5b01be817")
-	)
-	(wire
-		(pts
-			(xy 86.36 88.9) (xy 105.41 88.9)
+			(xy 86.36 88.9) (xy 111.76 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3287,13 +2778,13 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 99.06) (xy 50.8 96.52)
+			(xy 111.76 83.82) (xy 111.76 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bf6fb591-1dcd-4a44-bc31-6c7032a27bc2")
+		(uuid "bf148256-d76a-42de-b20a-cf423ef61b9f")
 	)
 	(wire
 		(pts
@@ -3307,6 +2798,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 58.42) (xy 77.47 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c363dd4e-5d3c-4900-b451-f1ad5431ace6")
+	)
+	(wire
+		(pts
 			(xy 219.71 67.31) (xy 226.06 67.31)
 		)
 		(stroke
@@ -3314,6 +2815,16 @@
 			(type default)
 		)
 		(uuid "c64fe27d-b7ae-4fbc-ab1f-335981ef2b71")
+	)
+	(wire
+		(pts
+			(xy 86.36 104.14) (xy 90.17 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6b57aa6-b858-404a-a2e4-462052c75f41")
 	)
 	(wire
 		(pts
@@ -3337,43 +2848,23 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 91.44) (xy 107.95 92.71)
+			(xy 246.38 85.09) (xy 246.38 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c9cb1369-fcd0-4797-87ce-f57dcb28bbca")
+		(uuid "cc8e21ef-2222-42b2-883f-21965c6a34ab")
 	)
 	(wire
 		(pts
-			(xy 241.3 107.95) (xy 234.95 107.95)
+			(xy 190.5 105.41) (xy 204.47 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ce404a79-8c10-4425-b481-6ff0e5f7bf0b")
-	)
-	(wire
-		(pts
-			(xy 139.7 123.19) (xy 157.48 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cfda1bfc-9efd-4af7-9d61-5d96bd47d0e6")
-	)
-	(wire
-		(pts
-			(xy 54.61 116.84) (xy 54.61 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1b5d50c-aa1a-4af5-b632-490a4c515bcf")
+		(uuid "cd993d2a-6fdd-4cb4-bfbf-2da697ae4861")
 	)
 	(wire
 		(pts
@@ -3387,23 +2878,13 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 119.38) (xy 31.75 119.38)
+			(xy 231.14 59.69) (xy 237.49 59.69)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d5af5a14-72b5-4b8f-b66b-cabc3676b3e2")
-	)
-	(wire
-		(pts
-			(xy 241.3 105.41) (xy 234.95 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7fcdee3-fe10-4828-b8ad-bb5400f61727")
+		(uuid "d83aca0a-95a6-4ad6-98ba-3df795899e68")
 	)
 	(wire
 		(pts
@@ -3417,13 +2898,33 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 105.41) (xy 204.47 105.41)
+			(xy 186.69 105.41) (xy 190.5 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d8cff347-aad7-467e-b8e4-1863bf6adb56")
+	)
+	(wire
+		(pts
+			(xy 190.5 105.41) (xy 190.5 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8f4d30d-9358-4b1a-b8a4-d4cbfb10f8e3")
+	)
+	(wire
+		(pts
+			(xy 246.38 86.36) (xy 246.38 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddc992a1-bb33-4d60-a3f6-2858932d68cf")
 	)
 	(wire
 		(pts
@@ -3437,6 +2938,16 @@
 	)
 	(wire
 		(pts
+			(xy 90.17 107.95) (xy 92.71 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0231511-db88-4329-913c-726aa004acf8")
+	)
+	(wire
+		(pts
 			(xy 55.88 104.14) (xy 52.07 104.14)
 		)
 		(stroke
@@ -3447,7 +2958,17 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 82.55) (xy 40.64 81.28)
+			(xy 219.71 49.53) (xy 219.71 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e37873a8-3171-47b7-9e3a-a8a8c1fd3e6c")
+	)
+	(wire
+		(pts
+			(xy 45.72 57.15) (xy 45.72 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3477,43 +2998,23 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 106.68) (xy 92.71 107.95)
+			(xy 237.49 106.68) (xy 241.3 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e84f4d32-4c60-47f3-84e5-59647e89c289")
+		(uuid "ea72d5f1-82f1-4573-adf0-fd5b70a186eb")
 	)
 	(wire
 		(pts
-			(xy 199.39 100.33) (xy 199.39 97.79)
+			(xy 234.95 105.41) (xy 238.76 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ecdfb6d9-775c-48db-a56d-0918209dd02e")
-	)
-	(wire
-		(pts
-			(xy 139.7 104.14) (xy 157.48 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee090a01-c1e8-4fc1-94f9-4c751ee266c1")
-	)
-	(wire
-		(pts
-			(xy 50.8 96.52) (xy 55.88 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef98307f-34a7-40ed-bce0-844689ccc3a5")
+		(uuid "eda4902a-def5-4705-bb07-94526f7abed2")
 	)
 	(wire
 		(pts
@@ -3527,23 +3028,23 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 104.14) (xy 92.71 105.41)
+			(xy 246.38 76.2) (xy 246.38 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f21fe53b-bbfc-4184-a13c-dab915a9e0f8")
+		(uuid "f44a623a-7d6f-47da-87ce-430e637b1e92")
 	)
 	(wire
 		(pts
-			(xy 107.95 85.09) (xy 107.95 86.36)
+			(xy 256.54 86.36) (xy 256.54 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f6ceec92-8e4d-494f-9454-8c517ef0f580")
+		(uuid "f5d5cb26-2df4-4491-bcd3-07395b9fa3a2")
 	)
 	(wire
 		(pts
@@ -3554,26 +3055,6 @@
 			(type default)
 		)
 		(uuid "f6dcfc6e-99a0-4385-be96-46e533e457d9")
-	)
-	(wire
-		(pts
-			(xy 35.56 99.06) (xy 50.8 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f81d1318-5dde-4b4d-a311-e211094d8961")
-	)
-	(wire
-		(pts
-			(xy 40.64 116.84) (xy 54.61 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f93f473f-9d04-41d8-bfa7-d0dff4f6e02c")
 	)
 	(wire
 		(pts
@@ -3597,355 +3078,17 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 120.65) (xy 204.47 120.65)
+			(xy 88.9 105.41) (xy 88.9 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fe2b38c0-d3e3-4629-9955-b0de9f9a4f25")
-	)
-	(label "DIAG_2"
-		(at 157.48 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "016c06e1-eb7f-46a0-adce-56de2b13a159")
-	)
-	(label "ROT_trk_1"
-		(at 40.64 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "02999cd6-e665-4c35-84b8-467de4e8b701")
-	)
-	(label "DIAG_1"
-		(at 40.64 119.38 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "115c361b-eabe-43be-88f5-548255674a13")
-	)
-	(label "DIR_2"
-		(at 195.58 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1e8c023c-3a2a-42de-84ee-ed316a8aa778")
-	)
-	(label "RX_TMC"
-		(at 35.56 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2393f60e-b228-4949-8b4d-196651fda50c")
-	)
-	(label "DIR_2"
-		(at 157.48 109.22 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4229559d-9cf2-4e3d-8a95-0ae991fda099")
-	)
-	(label "esp32_CLK"
-		(at 157.48 115.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4c17ab93-73c5-4299-9693-1435ed9103f3")
-	)
-	(label "TX_TMC"
-		(at 35.56 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "631a201f-4cc6-4f66-be24-498c00c37b9e")
-	)
-	(label "TX_TMC"
-		(at 157.48 123.19 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6bc044b7-1591-40ba-9dbb-19d50156bc84")
-	)
-	(label "ROT_trk_1"
-		(at 157.48 88.9 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "75ade205-6276-4782-b84f-05067f856f78")
-	)
-	(label "DIR_1"
-		(at 46.99 86.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "76126a27-e125-43eb-a0d7-2327881fd79a")
-	)
-	(label "DIAG_2"
-		(at 189.23 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "813210f3-80d9-49b3-86bb-6ebcef7f89eb")
-	)
-	(label "RX_TMC"
-		(at 157.48 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "82958815-6118-4934-b13e-d60f9576fcf9")
-	)
-	(label "STEP_2"
-		(at 157.48 111.76 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8b0db8a4-bbc3-44c9-a291-054357952d06")
-	)
-	(label "DIR_1"
-		(at 157.48 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8f0cffab-338d-4daa-a3c4-c12aba4936d9")
-	)
-	(label "STEP_2"
-		(at 195.58 85.09 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "972323ac-9a27-43f0-80f9-ccd6d96eec7d")
-	)
-	(label "ROT_trk_2"
-		(at 189.23 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9dc52d80-2b1c-4027-98a4-03e007b904b3")
-	)
-	(label "esp32_CLK"
-		(at 191.77 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a64f5d7a-0141-40c5-a539-d4257cb38702")
-	)
-	(label "ROT_trk_2"
-		(at 157.48 86.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b1846bf4-1def-4c7e-bed9-52e3754753ff")
-	)
-	(label "RX_TMC"
-		(at 184.15 100.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b6b8c9a1-f85f-4c2e-9e5e-cddcf45bca01")
-	)
-	(label "esp32_CLK"
-		(at 43.18 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c7373eb8-752b-406e-a411-df3ac77dda2f")
-	)
-	(label "EN_motor_2"
-		(at 189.23 118.11 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb639054-6382-477d-ab98-024ceeb6d92f")
-	)
-	(label "EN_motor_2"
-		(at 157.48 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ce9d2b5b-18f6-485a-9f2a-00e29a6516f7")
-	)
-	(label "TX_TMC"
-		(at 184.15 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d56eadeb-9486-4d37-be72-166d6f793a05")
-	)
-	(label "EN_motor_1"
-		(at 40.64 116.84 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d5882266-0e40-418e-ba5e-fac574085fd9")
-	)
-	(label "STEP_1"
-		(at 157.48 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "df5cf1f8-18bd-43e4-b3ba-0a143b9f4bce")
-	)
-	(label "EN_motor_1"
-		(at 157.48 78.74 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f1e1b859-446a-4210-b58c-1d5ca33185b0")
-	)
-	(label "STEP_1"
-		(at 46.99 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f70012b2-dac3-4084-8479-b4fd45713c1f")
-	)
-	(label "DIAG_1"
-		(at 157.48 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f925a9bd-ca68-4c74-8b7e-c377e7164358")
-	)
-	(global_label "DIAG_2"
-		(shape input)
-		(at 139.7 93.98 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "00ca65ed-f663-4f2b-81a2-0fb3cfef4a48")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.3043 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "ROT_TRK_2"
-		(shape input)
-		(at 139.7 86.36 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "55d7a550-ad70-4fd3-b7b1-d6f7ae6d9607")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.4944 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "fcefa785-d1f9-42c8-a33d-717c37f88ae0")
 	)
 	(global_label "EN_2"
 		(shape input)
-		(at 139.7 81.28 180)
+		(at 193.04 116.84 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3953,9 +3096,9 @@
 			)
 			(justify right)
 		)
-		(uuid "6650ceab-a25e-4e0c-8ef4-0cc9d5391c7d")
+		(uuid "2e185d46-aa99-4a20-8087-f6fa925d8b71")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.0582 81.28 0)
+			(at 185.3982 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3967,9 +3110,9 @@
 			)
 		)
 	)
-	(global_label "RX_TMC"
+	(global_label "RX_TX_TMC"
 		(shape input)
-		(at 139.7 120.65 180)
+		(at 48.26 96.52 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3977,9 +3120,33 @@
 			)
 			(justify right)
 		)
-		(uuid "6849c3d3-7eea-4f0a-bc5a-4a3869524040")
+		(uuid "755fa0b5-d32d-4a01-ad3e-33463f83b417")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.5787 120.65 0)
+			(at 34.994 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "RX_TX_TMC"
+		(shape input)
+		(at 177.8 97.79 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a17dcf1d-82ca-47d7-aeea-d39bc8ee767a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 164.534 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3993,7 +3160,7 @@
 	)
 	(global_label "DIR_2"
 		(shape input)
-		(at 139.7 109.22 180)
+		(at 195.58 87.63 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4003,127 +3170,7 @@
 		)
 		(uuid "a5375b92-69b1-4bf7-a98a-9c194e4e2a5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.3929 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "ROT_TRK_1"
-		(shape input)
-		(at 139.7 88.9 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ba42e3ef-388b-4c06-8c2f-03ef6f484d37")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.4944 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "STEP_2"
-		(shape input)
-		(at 139.7 111.76 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cd3c14f9-678a-4782-9327-a174827fda1b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.9416 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "DIR_1"
-		(shape input)
-		(at 139.7 101.6 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d8c7be55-0ddd-48ba-bcec-6eb860cddafc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.3929 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "STEP_1"
-		(shape input)
-		(at 139.7 104.14 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "da9bb3a8-ab1f-43d0-9a23-05b61a7622b0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.9416 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "esp32_CLK"
-		(shape input)
-		(at 139.7 115.57 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e8fd7752-7434-4e56-ba46-7e1a4ddc693b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.4944 115.57 0)
+			(at 187.2729 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4137,7 +3184,7 @@
 	)
 	(global_label "EN_1"
 		(shape input)
-		(at 139.7 78.74 180)
+		(at 41.91 120.65 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4145,9 +3192,9 @@
 			)
 			(justify right)
 		)
-		(uuid "e9ecffe6-359e-450e-a4dd-b5a8187645ce")
+		(uuid "a676d7e1-3831-40e7-9008-7f61846e39b6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.0582 78.74 0)
+			(at 34.2682 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4159,9 +3206,9 @@
 			)
 		)
 	)
-	(global_label "DIAG_1"
+	(global_label "STEP_2"
 		(shape input)
-		(at 139.7 96.52 180)
+		(at 195.58 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4169,9 +3216,9 @@
 			)
 			(justify right)
 		)
-		(uuid "f3801c9b-12ef-41c1-896b-3744cceb5042")
+		(uuid "cd3c14f9-678a-4782-9327-a174827fda1b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.3043 96.52 0)
+			(at 185.8216 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4183,9 +3230,9 @@
 			)
 		)
 	)
-	(global_label "TX_TMC"
+	(global_label "DIR_1"
 		(shape input)
-		(at 139.7 123.19 180)
+		(at 46.99 86.36 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4193,9 +3240,9 @@
 			)
 			(justify right)
 		)
-		(uuid "fe98a4db-6bba-46b3-8704-59638ca07f4f")
+		(uuid "d8c7be55-0ddd-48ba-bcec-6eb860cddafc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.8811 123.19 0)
+			(at 38.6829 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4207,253 +3254,19 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 237.49 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "014792ae-d2e4-4e82-84a1-90c779f9b22e")
-		(property "Reference" "#PWR0114"
-			(at 237.49 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 237.49 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 237.49 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 237.49 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 237.49 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2e587bb1-fe7b-4b67-96d0-363b2007155d")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 195.58 95.25 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "04bf4c6d-13a1-41d2-a9ea-6455b45a7b1d")
-		(property "Reference" "R31"
-			(at 195.58 95.25 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 195.58 97.282 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
-			(at 195.58 97.028 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 195.58 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd6b9e19-f703-4dbe-952b-36190d003df4")
-		)
-		(pin "2"
-			(uuid "04bca99e-5676-404e-bbcd-3250e93ed08e")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "R31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 41.91 106.68 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "109c5c39-5879-41b1-99b8-c973ec4a81f5")
-		(property "Reference" "#PWR0120"
-			(at 45.72 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 36.83 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.91 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.91 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 41.91 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b6ed7b30-4eb4-4c1a-a7b1-69ed9a8469f1")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0120")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 179.07 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+	(global_label "STEP_1"
+		(shape input)
+		(at 46.99 83.82 180)
 		(fields_autoplaced yes)
-		(uuid "11aa949a-27c0-4b0c-8572-b346911fd3b0")
-		(property "Reference" "#PWR0130"
-			(at 179.07 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "da9bb3a8-ab1f-43d0-9a23-05b61a7622b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 37.2316 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4461,138 +3274,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "GND1"
-			(at 179.07 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 179.07 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 179.07 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f80078dc-f3ed-40f6-930e-20c47d2fe68d")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0130")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 219.71 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "12b978b0-0ab7-4626-b0d9-fc1824c9d771")
-		(property "Reference" "#PWR0103"
-			(at 219.71 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V_2"
-			(at 219.71 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 219.71 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 219.71 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3cf99e5f-395f-488d-bb4d-2eef15e30dbf")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0103")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
@@ -4608,7 +3290,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "132a97f4-24fb-4dc3-931d-bd8165df13fb")
-		(property "Reference" "C36"
+		(property "Reference" "C13"
 			(at 82.042 71.882 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4630,7 +3312,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 76.2 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -4663,6 +3345,28 @@
 				)
 			)
 		)
+		(property "Indicator" ""
+			(at 76.2 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 76.2 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9b75906e-2db4-4965-9c3e-f1eb8296c500")
 		)
@@ -4672,7 +3376,108 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C36")
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 252.73 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "137a64b5-618b-472d-9556-87b5535e9b91")
+		(property "Reference" "R18"
+			(at 252.73 86.36 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 252.73 88.392 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 252.73 88.138 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 252.73 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 252.73 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 252.73 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "deb9771b-e181-4494-bab3-0954d3b79661")
+		)
+		(pin "2"
+			(uuid "375a44ea-edd0-4cee-aba9-a95820c23c2b")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -4690,7 +3495,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1534834e-1a8b-4f16-b809-ddecd04d73d6")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR042"
 			(at 64.77 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4750,86 +3555,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 49.53 111.76 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "16a442da-980e-4c79-a606-f0cdc4ee0176")
-		(property "Reference" "R33"
-			(at 49.53 111.76 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "20k"
-			(at 49.53 113.792 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
-			(at 49.53 113.538 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 49.53 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0402cb16-c9ce-4c3b-8eb8-5c68c7ba5923")
-		)
-		(pin "2"
-			(uuid "123e7358-de23-40fd-ac02-51502518db17")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "R33")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -4846,7 +3572,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "186e8313-f236-42fe-9db9-7138623eacb8")
-		(property "Reference" "C38"
+		(property "Reference" "C19"
 			(at 207.518 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4868,7 +3594,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 205.74 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4901,34 +3627,8 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "ae3d7388-e2fc-4b45-885e-01e84f43948c")
-		)
-		(pin "2"
-			(uuid "3f7fa0e0-591a-417d-95b5-526942ec8245")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 88.9 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1f6936ef-ff79-4c0b-af85-35fdf32f53fd")
-		(property "Reference" "#PWR0110"
-			(at 88.9 87.63 0)
+		(property "Indicator" ""
+			(at 205.74 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4938,8 +3638,57 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
-			(at 88.9 78.74 0)
+		(property "Rating" ""
+			(at 205.74 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae3d7388-e2fc-4b45-885e-01e84f43948c")
+		)
+		(pin "2"
+			(uuid "3f7fa0e0-591a-417d-95b5-526942ec8245")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
+					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 205.74 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ddd3adf-de10-41ef-a80b-2178708bce22")
+		(property "Reference" "#PWR053"
+			(at 205.74 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 205.74 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4949,7 +3698,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 83.82 0)
+			(at 205.74 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4960,7 +3709,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 83.82 0)
+			(at 205.74 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4970,8 +3719,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 88.9 83.82 0)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 205.74 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4982,20 +3731,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "52545e3e-e187-4406-a878-bfc4a6abd54f")
+			(uuid "620e7f5d-f5f8-477b-959b-edef3a9f5245")
 		)
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0110")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 41.91 111.76 90)
+		(lib_id "power:GND")
+		(at 55.88 91.44 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5003,9 +3752,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1fd3b7af-f89c-4080-a019-9cebf85eefe1")
-		(property "Reference" "#PWR0122"
-			(at 45.72 111.76 0)
+		(uuid "21fe9029-ffab-4e5d-ae08-07b9fb68dab2")
+		(property "Reference" "#PWR041"
+			(at 49.53 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5015,8 +3764,86 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 38.608 111.76 90)
+		(property "Value" "GND"
+			(at 51.816 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 55.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 55.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41f4a8ea-2612-42a1-ab78-be1a366393ad")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 71.12 52.07 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25f129fd-a443-49ce-a4a3-44b1ba86b342")
+		(property "Reference" "#FLG03"
+			(at 73.025 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 74.93 52.0699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5027,7 +3854,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 41.91 111.76 0)
+			(at 71.12 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5038,7 +3865,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 41.91 111.76 0)
+			(at 71.12 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5048,8 +3875,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 41.91 111.76 0)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 71.12 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5060,12 +3887,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "d0669b11-03ee-4769-80ec-7ab59b109aa4")
+			(uuid "9734f7dc-813b-4f8e-bc83-36c63ee5470e")
 		)
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0122")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -5082,7 +3909,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "281f8cc6-2130-47d2-a615-815bffb37360")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR051"
 			(at 199.39 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5093,7 +3920,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 199.39 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5142,7 +3969,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0106")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -5160,7 +3987,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "299acce1-aba8-4c31-88ab-e821ed737437")
-		(property "Reference" "C45"
+		(property "Reference" "C23"
 			(at 244.602 97.282 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5171,7 +3998,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22pF"
+		(property "Value" "22nF"
 			(at 245.872 99.568 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5182,7 +4009,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 238.76 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5215,6 +4042,28 @@
 				)
 			)
 		)
+		(property "Indicator" ""
+			(at 238.76 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 238.76 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e95ac263-aa6f-4fbb-9018-7d1022b6fde2")
 		)
@@ -5224,7 +4073,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C45")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -5242,7 +4091,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d8231d4-21e6-4d17-b284-14e17b411add")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR047"
 			(at 101.6 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -5253,7 +4102,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 101.6 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5302,91 +4151,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0126")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Potentiometer_Small")
-		(at 256.54 90.17 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2f7e433d-0c42-4ab0-b4ae-4a3ff82c99da")
-		(property "Reference" "RV5"
-			(at 259.08 88.8999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "20k"
-			(at 259.08 91.4399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical"
-			(at 256.54 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Potentiometer"
-			(at 256.54 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "69a72eb3-d624-4aa7-b425-ec2b42194aa8")
-		)
-		(pin "2"
-			(uuid "4e9ab372-b804-4996-b61e-116a5e2ad1e7")
-		)
-		(pin "3"
-			(uuid "6d27003a-740c-4c2a-91fb-ab1ab03b012a")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "RV5")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -5403,7 +4168,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34b9782b-0555-442b-98d4-5f40be241e09")
-		(property "Reference" "RS3"
+		(property "Reference" "RS2"
 			(at 95.25 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5423,7 +4188,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 95.25 123.698 90)
 			(hide yes)
 			(show_name no)
@@ -5456,6 +4221,28 @@
 				)
 			)
 		)
+		(property "Indicator" ""
+			(at 95.25 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 95.25 121.92 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bf1f20ae-d4a6-44ba-a951-e82c4987bb57")
 		)
@@ -5465,7 +4252,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "RS3")
+					(reference "RS2")
 					(unit 1)
 				)
 			)
@@ -5482,7 +4269,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34d69e0f-d23e-4cad-ae3d-348cd0aa72f8")
-		(property "Reference" "C35"
+		(property "Reference" "C12"
 			(at 58.928 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5504,7 +4291,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 57.15 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -5537,35 +4324,8 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "1bc357a8-1648-4fa6-a009-d449ace359f0")
-		)
-		(pin "2"
-			(uuid "81d89bfd-904d-450b-a445-b3c35f1b9707")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 189.23 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b457350-fb88-4388-8f13-02289acc4b14")
-		(property "Reference" "#PWR0109"
-			(at 189.23 80.01 0)
+		(property "Indicator" ""
+			(at 57.15 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5575,8 +4335,9 @@
 				)
 			)
 		)
-		(property "Value" "+12V_2"
-			(at 189.23 71.12 0)
+		(property "Rating" ""
+			(at 57.15 69.85 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5585,8 +4346,56 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 189.23 76.2 0)
+		(pin "1"
+			(uuid "1bc357a8-1648-4fa6-a009-d449ace359f0")
+		)
+		(pin "2"
+			(uuid "81d89bfd-904d-450b-a445-b3c35f1b9707")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 228.6 59.69 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3cb65512-4d8c-4242-bc2e-d22c8cc8edbc")
+		(property "Reference" "C21"
+			(at 230.378 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 231.648 62.738 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 228.6 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5597,7 +4406,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 76.2 0)
+			(at 228.6 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5607,8 +4416,30 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 189.23 76.2 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 228.6 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 228.6 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 228.6 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5619,12 +4450,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "276668ab-c59f-45d3-9021-839434bc4c92")
+			(uuid "79eda405-c373-4428-8e97-e20ed4fbb71f")
+		)
+		(pin "2"
+			(uuid "746f5f82-002d-4a14-9a59-99a4611746c5")
 		)
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0109")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -5642,7 +4476,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3eb2f916-ebb2-4e62-9817-76db2da35529")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR044"
 			(at 71.12 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -5653,7 +4487,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 71.12 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5702,7 +4536,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0128")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -5710,7 +4544,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 40.64 74.93 0)
+		(at 45.72 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5720,8 +4554,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4491c2dd-be68-40ec-a478-9dc2ed037409")
-		(property "Reference" "#PWR0105"
-			(at 40.64 78.74 0)
+		(property "Reference" "#PWR038"
+			(at 45.72 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5731,8 +4565,8 @@
 				)
 			)
 		)
-		(property "Value" "+12V_1"
-			(at 40.64 69.85 0)
+		(property "Value" "VSYS"
+			(at 45.72 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5742,7 +4576,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 74.93 0)
+			(at 45.72 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5753,7 +4587,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 74.93 0)
+			(at 45.72 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5764,7 +4598,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 40.64 74.93 0)
+			(at 45.72 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5780,7 +4614,84 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0105")
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 204.47 92.71 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "461e4772-5072-404b-a957-81f17adfd522")
+		(property "Reference" "#PWR052"
+			(at 198.12 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 200.406 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 204.47 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f2f2c0fb-5fe8-47d5-b883-7d28c8ef9b44")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -5797,7 +4708,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48a8ccf9-128d-4f31-836e-8565740ac6ef")
-		(property "Reference" "C34"
+		(property "Reference" "C15"
 			(at 81.788 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5819,7 +4730,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 80.01 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5852,6 +4763,28 @@
 				)
 			)
 		)
+		(property "Indicator" ""
+			(at 80.01 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 80.01 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "671fd47c-5a15-4c09-a708-1523bd14893f")
 		)
@@ -5861,7 +4794,108 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C34")
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 111.76 92.71 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4bcab38c-c1a8-4954-9913-9cfa816c73c3")
+		(property "Reference" "R17"
+			(at 111.76 92.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5.1k"
+			(at 113.792 92.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 113.538 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 111.76 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 111.76 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 111.76 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4b0963f-f9a0-4a9f-9d58-34d301ec1368")
+		)
+		(pin "2"
+			(uuid "fcb303f4-4ad4-4f9a-89d7-78e2ed7f8963")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -5878,7 +4912,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dbfe89b-3c34-4d37-8480-948305873a41")
-		(property "Reference" "C37"
+		(property "Reference" "C22"
 			(at 230.378 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5900,7 +4934,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 228.6 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -5933,6 +4967,28 @@
 				)
 			)
 		)
+		(property "Indicator" ""
+			(at 228.6 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 228.6 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "225ce773-fea7-42ea-adfd-abbd03f8ef0a")
 		)
@@ -5942,7 +4998,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C37")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -5959,7 +5015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4fd6019c-d9dc-4a1e-84a4-23741f80cc52")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR040"
 			(at 50.8 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5970,7 +5026,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 50.8 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6019,7 +5075,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0101")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -6037,7 +5093,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "536ef0d7-60e8-44e3-86e1-2b74a5c6108c")
-		(property "Reference" "U6"
+		(property "Reference" "U4"
 			(at 75.8033 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6059,7 +5115,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias"
+		(property "Footprint" "Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
 			(at 71.12 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -6083,6 +5139,28 @@
 		)
 		(property "Description" "2-phase stepper motor driver, 256 µSteps, 2.8A peak, 2.0A RMS, VS = 4.75..29V, STEP/DIR and UART interface, VQFN-28"
 			(at 71.12 136.144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 71.12 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 71.12 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6182,7 +5260,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "U6")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -6190,7 +5268,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 256.54 93.98 0)
+		(at 256.54 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6199,8 +5277,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54602f17-2438-4bb7-a061-5e38a3ad66dc")
-		(property "Reference" "#PWR0118"
-			(at 256.54 100.33 0)
+		(property "Reference" "#PWR061"
+			(at 256.54 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6210,8 +5288,8 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
-			(at 256.54 98.044 0)
+		(property "Value" "GND"
+			(at 256.54 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6221,7 +5299,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 93.98 0)
+			(at 256.54 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6232,7 +5310,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 93.98 0)
+			(at 256.54 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6243,7 +5321,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 256.54 93.98 0)
+			(at 256.54 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6259,7 +5337,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0118")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -6267,7 +5345,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 40.64 82.55 0)
+		(at 45.72 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6276,8 +5354,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "566347a4-889f-4ac0-98b0-f95a8ccc6b12")
-		(property "Reference" "#PWR0108"
-			(at 40.64 88.9 0)
+		(property "Reference" "#PWR039"
+			(at 45.72 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6287,8 +5365,8 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
-			(at 40.64 86.614 0)
+		(property "Value" "GND"
+			(at 45.72 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6298,7 +5376,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 82.55 0)
+			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6309,7 +5387,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 82.55 0)
+			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6320,7 +5398,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 40.64 82.55 0)
+			(at 45.72 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6336,7 +5414,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0108")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -6354,7 +5432,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "573de804-b1be-44ae-a027-bd9e5b4af493")
-		(property "Reference" "RS2"
+		(property "Reference" "RS1"
 			(at 95.25 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6374,7 +5452,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 95.25 117.602 90)
 			(hide yes)
 			(show_name no)
@@ -6407,6 +5485,28 @@
 				)
 			)
 		)
+		(property "Indicator" ""
+			(at 95.25 119.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 95.25 119.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0e829d17-751f-4289-835f-66b634846c5c")
 		)
@@ -6416,7 +5516,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "RS2")
+					(reference "RS1")
 					(unit 1)
 				)
 			)
@@ -6434,7 +5534,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5900b1ea-540d-4712-bcd8-fdbd7da5d294")
-		(property "Reference" "C44"
+		(property "Reference" "C16"
 			(at 96.012 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6445,7 +5545,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22pF"
+		(property "Value" "22nF"
 			(at 97.282 98.298 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6456,7 +5556,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 90.17 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6489,6 +5589,28 @@
 				)
 			)
 		)
+		(property "Indicator" ""
+			(at 90.17 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 90.17 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c3d33336-be01-4d28-ba26-25491f2fbe72")
 		)
@@ -6498,258 +5620,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C44")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 46.99 93.98 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "648b9cde-28f6-44d9-8f54-4c379bdb59c3")
-		(property "Reference" "R30"
-			(at 46.99 93.98 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 46.99 96.012 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
-			(at 46.99 95.758 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 46.99 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 46.99 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "62a89919-58f7-4930-862d-ab24da25686d")
-		)
-		(pin "2"
-			(uuid "a1a095e8-e91a-416b-921d-959204464b48")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "R30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 30.48 123.19 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7013a2cb-b206-4cc8-a61a-de2c0f3ef2d1")
-		(property "Reference" "DIAG_1"
-			(at 21.336 123.19 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "LED"
-			(at 24.384 125.476 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "PCM_LED_SMD_AKL:LED_0603_1608Metric_Pad1.05x0.95mm"
-			(at 30.48 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 30.48 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 30.48 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c7bef659-d0ae-4ed4-b27e-e756dc3050a5")
-		)
-		(pin "2"
-			(uuid "35c1accb-600f-4a73-aa54-be09f0bf0d4e")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "DIAG_1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 35.56 119.38 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "71bc6bb8-72e5-4bdd-9ef5-cd3004fed5b7")
-		(property "Reference" "R35"
-			(at 35.56 119.38 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 35.56 121.412 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
-			(at 35.56 121.158 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 35.56 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 35.56 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "32ba87ea-452c-477b-9da5-9766ac2d0b06")
-		)
-		(pin "2"
-			(uuid "6ee0af05-f769-4492-81b7-681a0a55ccab")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "R35")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -6767,7 +5638,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7522a7bb-95c6-448e-b21d-af058d8a5470")
-		(property "Reference" "C40"
+		(property "Reference" "C20"
 			(at 230.632 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6789,7 +5660,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 224.79 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -6822,6 +5693,28 @@
 				)
 			)
 		)
+		(property "Indicator" ""
+			(at 224.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 224.79 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "75313466-8f99-4999-a8a1-0307eb8b498d")
 		)
@@ -6831,84 +5724,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 190.5 107.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "76cfe2c9-5f7d-4a55-9dd9-c7d22e9d48c9")
-		(property "Reference" "#PWR0124"
-			(at 194.31 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 185.42 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 190.5 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 190.5 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2e74e92c-21a8-4777-a4f8-f74f77885464")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0124")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -6926,7 +5742,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7b3dc825-6b34-4220-bc24-06ec1c51f526")
-		(property "Reference" "RS4"
+		(property "Reference" "RS3"
 			(at 243.84 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6946,7 +5762,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 243.84 118.872 90)
 			(hide yes)
 			(show_name no)
@@ -6979,6 +5795,28 @@
 				)
 			)
 		)
+		(property "Indicator" ""
+			(at 243.84 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 243.84 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2392ec3a-ec0b-44e3-8080-908a75363a0c")
 		)
@@ -6988,7 +5826,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "RS4")
+					(reference "RS3")
 					(unit 1)
 				)
 			)
@@ -7005,7 +5843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d20187d-5995-4931-afb8-8766853d5c25")
-		(property "Reference" "#PWR0121"
+		(property "Reference" "#PWR050"
 			(at 193.04 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7066,7 +5904,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0121")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -7074,7 +5912,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 245.11 85.09 90)
+		(at 246.38 76.2 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7083,8 +5921,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7fae5536-bbfd-4f49-a2ce-ef416b32f4ef")
-		(property "Reference" "#PWR0115"
-			(at 251.46 85.09 0)
+		(property "Reference" "#PWR059"
+			(at 246.38 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7094,8 +5932,8 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
-			(at 250.952 85.09 90)
+		(property "Value" "GND"
+			(at 246.38 70.358 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7105,7 +5943,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 245.11 85.09 0)
+			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7116,7 +5954,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 85.09 0)
+			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7127,7 +5965,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 245.11 85.09 0)
+			(at 246.38 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7143,86 +5981,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 198.12 107.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8029d61d-ce26-44e1-997c-b90e543ac998")
-		(property "Reference" "R34"
-			(at 198.12 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 198.12 109.982 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
-			(at 198.12 109.728 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 198.12 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "258309ed-029c-4375-8832-9f2f3327688d")
-		)
-		(pin "2"
-			(uuid "ef7aacec-ff57-4947-9267-3c5862952505")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "R34")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -7230,7 +5989,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 189.23 83.82 0)
+		(at 205.74 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7239,8 +5998,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "866a9542-8734-4a6d-952f-ac8142e1d7b5")
-		(property "Reference" "#PWR0113"
-			(at 189.23 90.17 0)
+		(property "Reference" "#PWR054"
+			(at 205.74 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7250,8 +6009,8 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
-			(at 189.23 87.884 0)
+		(property "Value" "GND"
+			(at 205.74 63.754 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7261,7 +6020,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 83.82 0)
+			(at 205.74 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7272,7 +6031,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 83.82 0)
+			(at 205.74 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7283,7 +6042,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 189.23 83.82 0)
+			(at 205.74 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7299,7 +6058,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0113")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -7317,7 +6076,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8693a418-7439-4f11-a7dd-2bfaa9ba793d")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR057"
 			(at 219.71 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7328,7 +6087,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 219.71 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7377,7 +6136,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0131")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -7385,7 +6144,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 198.12 113.03 90)
+		(at 256.54 93.98 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7393,9 +6152,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8f944055-de7b-434d-b45c-a6878d1ca91e")
-		(property "Reference" "R36"
-			(at 198.12 113.03 90)
+		(uuid "87045436-4d20-4cbd-9936-79a9e1c5cca5")
+		(property "Reference" "R19"
+			(at 256.54 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7404,8 +6163,8 @@
 				)
 			)
 		)
-		(property "Value" "20k"
-			(at 198.12 115.062 90)
+		(property "Value" "5.1k"
+			(at 258.572 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7414,8 +6173,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
-			(at 198.12 114.808 90)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 258.318 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7426,7 +6185,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 198.12 113.03 0)
+			(at 256.54 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7437,7 +6196,29 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 198.12 113.03 0)
+			(at 256.54 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 256.54 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 256.54 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7448,23 +6229,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "42013414-3970-4ea4-91f3-dddb9e42b7aa")
+			(uuid "fc56d406-696a-4cfc-9cde-965c952d2ddc")
 		)
 		(pin "2"
-			(uuid "9979980e-66ec-4e55-9386-846d35154999")
+			(uuid "2451d888-b0d2-47f9-9655-ef5bf7e64599")
 		)
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "R36")
+					(reference "R19")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 107.95 85.09 0)
+		(lib_id "Device:R")
+		(at 106.68 83.82 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7472,10 +6253,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "987a26e1-5c8e-4339-8eb2-693eaabeebb8")
-		(property "Reference" "#PWR0112"
-			(at 107.95 88.9 0)
-			(hide yes)
+		(uuid "a0f7c603-82d5-4ad9-84fb-bc0de0cc32f5")
+		(property "Reference" "R16"
+			(at 106.68 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7484,8 +6264,8 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
-			(at 107.95 80.01 0)
+		(property "Value" "5.1k"
+			(at 106.68 85.852 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7494,8 +6274,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 107.95 85.09 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 106.68 85.598 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7506,7 +6286,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 85.09 0)
+			(at 106.68 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7516,8 +6296,30 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 107.95 85.09 0)
+		(property "Description" "Resistor"
+			(at 106.68 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 106.68 83.82 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 106.68 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7528,20 +6330,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "c57895c1-4ef6-45fe-90be-6d16aaffd644")
+			(uuid "06c73485-bd1e-47a5-9070-26ec87ad4032")
+		)
+		(pin "2"
+			(uuid "17d8acb5-4675-4a30-82a6-e247df44ea35")
 		)
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0112")
+					(reference "R16")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 190.5 113.03 90)
+		(lib_id "power:+12V")
+		(at 71.12 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7549,9 +6354,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9b958aa7-8640-4b7d-a9e4-197161084fed")
-		(property "Reference" "#PWR0125"
-			(at 194.31 113.03 0)
+		(fields_autoplaced yes)
+		(uuid "a26143f2-0a96-4080-a135-c2cdc3849336")
+		(property "Reference" "#PWR043"
+			(at 71.12 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7561,19 +6367,18 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 187.198 113.03 90)
+		(property "Value" "VSYS"
+			(at 71.12 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 113.03 0)
+			(at 71.12 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7584,7 +6389,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 113.03 0)
+			(at 71.12 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7594,8 +6399,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 190.5 113.03 0)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 71.12 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7606,12 +6411,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f91f818e-79f0-4a4d-b0af-c5ed6a99820a")
+			(uuid "93abede5-db53-4e7d-999f-8308775d3ecf")
 		)
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0125")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -7619,7 +6424,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 96.52 83.82 90)
+		(at 99.06 77.47 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7628,8 +6433,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5d3e879-ca56-44c3-9308-969def7f4e49")
-		(property "Reference" "#PWR0111"
-			(at 102.87 83.82 0)
+		(property "Reference" "#PWR046"
+			(at 99.06 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7639,8 +6444,8 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
-			(at 102.362 83.82 90)
+		(property "Value" "GND"
+			(at 99.06 71.628 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7650,7 +6455,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 96.52 83.82 0)
+			(at 99.06 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7661,7 +6466,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 83.82 0)
+			(at 99.06 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7672,7 +6477,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 83.82 0)
+			(at 99.06 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7688,7 +6493,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0111")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -7696,7 +6501,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 107.95 92.71 0)
+		(at 111.76 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7705,8 +6510,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a86f296e-03db-493e-962d-c5a404685a6a")
-		(property "Reference" "#PWR0116"
-			(at 107.95 99.06 0)
+		(property "Reference" "#PWR048"
+			(at 111.76 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7716,8 +6521,8 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
-			(at 107.95 96.774 0)
+		(property "Value" "GND"
+			(at 111.76 100.584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7727,7 +6532,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 92.71 0)
+			(at 111.76 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7738,7 +6543,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 92.71 0)
+			(at 111.76 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7749,7 +6554,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 107.95 92.71 0)
+			(at 111.76 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7765,7 +6570,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0116")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -7783,7 +6588,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8bd5409-d4e9-45f0-923a-1bd1d3a2083d")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR045"
 			(at 88.9 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -7794,7 +6599,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 88.9 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7843,7 +6648,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0100")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -7851,7 +6656,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small_US")
-		(at 40.64 78.74 0)
+		(at 45.72 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7860,8 +6665,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7698385-d199-4fa0-99f7-cac348aa555d")
-		(property "Reference" "C39"
-			(at 43.18 77.5969 0)
+		(property "Reference" "C11"
+			(at 48.26 52.1969 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7871,8 +6676,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
-			(at 43.18 79.756 0)
+		(property "Value" "47uF"
+			(at 48.26 54.356 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7882,8 +6687,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-12_Kemet-S_HandSolder"
-			(at 40.64 78.74 0)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+			(at 45.72 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7894,7 +6699,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 78.74 0)
+			(at 45.72 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7905,7 +6710,29 @@
 			)
 		)
 		(property "Description" "capacitor, small US symbol"
-			(at 40.64 78.74 0)
+			(at 45.72 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 45.72 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 45.72 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7924,7 +6751,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C39")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -8034,6 +6861,28 @@
 				(justify left)
 			)
 		)
+		(property "Indicator" ""
+			(at 246.38 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 246.38 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "d5b6c205-9109-4177-b85e-374269d61ca0")
 		)
@@ -8056,163 +6905,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 71.12 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ca7691c0-f400-4fcf-98db-c7ae76faaa8d")
-		(property "Reference" "#PWR099"
-			(at 71.12 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V_1"
-			(at 71.12 60.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 71.12 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 71.12 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4fb4acc1-0811-4ce1-957c-600e038332bf")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR099")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 184.15 120.65 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cfb609b0-af57-44d0-a748-4f756cd375a8")
-		(property "Reference" "R37"
-			(at 184.15 120.65 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 184.15 122.682 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
-			(at 184.15 122.428 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 184.15 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "59b1546b-4257-43a3-b717-0a7b9d78d86f")
-		)
-		(pin "2"
-			(uuid "14888da9-f285-413a-bb7c-b0b009776543")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "R37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 237.49 67.31 0)
 		(unit 1)
@@ -8224,7 +6916,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d0828520-fa18-4d5d-9f35-b29db4f096f9")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR058"
 			(at 237.49 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8235,7 +6927,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 237.49 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8284,7 +6976,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0104")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -8394,6 +7086,28 @@
 				(justify left)
 			)
 		)
+		(property "Indicator" ""
+			(at 97.79 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 97.79 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "855e0573-b534-49c2-9d5c-f976a349daae")
 		)
@@ -8416,165 +7130,9 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 256.54 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d3369a4b-c408-484c-b222-5f33def4967e")
-		(property "Reference" "#PWR0117"
-			(at 256.54 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 256.54 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 256.54 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 256.54 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2329ceed-b225-4992-959c-3bc8a12e549c")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0117")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 49.53 106.68 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d6eacfa1-80b3-4957-a8c3-53b39f8be647")
-		(property "Reference" "R32"
-			(at 49.53 106.68 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 49.53 108.712 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0603"
-			(at 49.53 108.458 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 49.53 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "81bea7cf-9248-4892-b2bd-ab1c86582d8c")
-		)
-		(pin "2"
-			(uuid "c5326bb8-7eb6-41af-bbc6-832a917999b6")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "R32")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
-		(at 92.71 83.82 270)
-		(mirror x)
+		(at 99.06 80.01 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8583,8 +7141,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d85a6036-b434-493a-8c20-3d42aa538291")
-		(property "Reference" "C41"
-			(at 90.678 81.026 90)
+		(property "Reference" "C17"
+			(at 96.266 82.042 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8594,8 +7152,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF"
-			(at 90.424 86.868 90)
+		(property "Value" "2.2uF"
+			(at 102.108 82.296 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8605,8 +7163,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
-			(at 92.71 83.82 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 99.06 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8617,7 +7175,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 83.82 0)
+			(at 99.06 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8628,7 +7186,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 92.71 83.82 0)
+			(at 99.06 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 99.06 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 99.06 80.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8647,7 +7227,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C41")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -8664,7 +7244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d867620f-4f7e-4cf0-8e29-cbaa43f71313")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR037"
 			(at 35.56 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8675,7 +7255,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 36.322 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8724,7 +7304,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0119")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -8732,7 +7312,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 182.88 105.41 270)
+		(at 186.69 105.41 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8741,8 +7321,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dc10262f-fe2c-44aa-af54-f9422cd99076")
-		(property "Reference" "#PWR0123"
-			(at 176.53 105.41 0)
+		(property "Reference" "#PWR049"
+			(at 180.34 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8752,8 +7332,8 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
-			(at 177.292 105.41 90)
+		(property "Value" "GND"
+			(at 181.102 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8763,7 +7343,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 182.88 105.41 0)
+			(at 186.69 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8774,7 +7354,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 105.41 0)
+			(at 186.69 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8785,7 +7365,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 105.41 0)
+			(at 186.69 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8801,7 +7381,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0123")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -8809,7 +7389,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small_US")
-		(at 189.23 80.01 0)
+		(at 205.74 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8818,8 +7398,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e0fe1fd8-f6bd-423c-a2dd-552a98e3ce2e")
-		(property "Reference" "C42"
-			(at 191.77 78.8669 0)
+		(property "Reference" "C18"
+			(at 208.28 54.7369 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8829,8 +7409,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
-			(at 191.77 81.026 0)
+		(property "Value" "47uF"
+			(at 208.28 56.896 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8840,8 +7420,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3216-12_Kemet-S_HandSolder"
-			(at 189.23 80.01 0)
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+			(at 205.74 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8852,7 +7432,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 80.01 0)
+			(at 205.74 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8863,7 +7443,29 @@
 			)
 		)
 		(property "Description" "capacitor, small US symbol"
-			(at 189.23 80.01 0)
+			(at 205.74 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 205.74 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 205.74 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8882,7 +7484,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C42")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -8900,7 +7502,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea26c10e-2f3f-417f-8ec8-41efa3b7da8a")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR055"
 			(at 213.36 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -8960,15 +7562,15 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0107")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 30.48 129.54 0)
+		(lib_id "Device:C_Small")
+		(at 80.01 58.42 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8976,31 +7578,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f34ca600-c427-4298-b20d-938c3b53b6d6")
-		(property "Reference" "#PWR0127"
-			(at 30.48 135.89 0)
-			(hide yes)
+		(uuid "ed74bbaf-177f-44d5-996c-3fa33922d7fc")
+		(property "Reference" "C14"
+			(at 81.788 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND1"
-			(at 30.48 134.62 0)
+		(property "Value" "0.1uF"
+			(at 83.058 61.468 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 30.48 129.54 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 80.01 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9011,7 +7613,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 129.54 0)
+			(at 80.01 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9021,8 +7623,30 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 30.48 129.54 0)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 80.01 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 80.01 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 80.01 58.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9033,12 +7657,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "33dada62-76d1-454d-8268-efc60fe24398")
+			(uuid "ff9458a7-394d-4bc7-81ee-25aa02cd8286")
+		)
+		(pin "2"
+			(uuid "fe9132f3-b6bc-44ae-bf4a-a3e5be88af09")
 		)
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0127")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -9056,7 +7683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f37db0f0-87da-4bfc-b75b-c62b4fe8fff4")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR060"
 			(at 250.19 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9067,7 +7694,7 @@
 				)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 250.19 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9116,16 +7743,15 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "#PWR0129")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 179.07 124.46 270)
-		(mirror x)
+		(lib_id "power:+12V")
+		(at 219.71 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9133,31 +7759,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f481c547-56ef-4b29-b538-e2d650e64819")
-		(property "Reference" "DIAG_2"
-			(at 169.926 124.46 90)
+		(fields_autoplaced yes)
+		(uuid "f53b5078-2b7d-4516-b13b-856167574f37")
+		(property "Reference" "#PWR056"
+			(at 219.71 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "LED"
-			(at 172.974 126.746 90)
+		(property "Value" "VSYS"
+			(at 219.71 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_LED_SMD_AKL:LED_0603_1608Metric_Pad1.05x0.95mm"
-			(at 179.07 124.46 0)
+		(property "Footprint" ""
+			(at 219.71 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9168,7 +7794,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 124.46 0)
+			(at 219.71 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9178,19 +7804,8 @@
 				)
 			)
 		)
-		(property "Description" "Light emitting diode"
-			(at 179.07 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 179.07 124.46 0)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 219.71 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9201,15 +7816,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c65485d-8352-480a-b8ad-23b5cc195348")
-		)
-		(pin "2"
-			(uuid "ad753330-4219-434f-9387-e9bf62148101")
+			(uuid "bedbcc47-5d2d-4ce4-8cf6-e1699a9bb347")
 		)
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "DIAG_2")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -9217,8 +7829,8 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 241.3 85.09 270)
-		(mirror x)
+		(at 246.38 81.28 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9227,8 +7839,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f5423578-4a96-4d77-ae35-418b3c8893c6")
-		(property "Reference" "C43"
-			(at 239.268 82.296 90)
+		(property "Reference" "C24"
+			(at 243.586 83.312 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9238,8 +7850,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF"
-			(at 239.014 88.138 90)
+		(property "Value" "2.2uF"
+			(at 249.428 83.566 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9249,8 +7861,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Capacitor:C_0603"
-			(at 241.3 85.09 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 246.38 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9261,7 +7873,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 85.09 0)
+			(at 246.38 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9272,7 +7884,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 241.3 85.09 0)
+			(at 246.38 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 246.38 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 246.38 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9291,7 +7925,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "C43")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -9308,7 +7942,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7c5499d-7363-4c2b-abf8-bba967ae63c2")
-		(property "Reference" "RS5"
+		(property "Reference" "RS4"
 			(at 243.84 123.19 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9328,7 +7962,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_1206_3216Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 243.84 124.968 90)
 			(hide yes)
 			(show_name no)
@@ -9361,6 +7995,28 @@
 				)
 			)
 		)
+		(property "Indicator" ""
+			(at 243.84 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 243.84 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2ac836a2-795f-4317-9ecd-2f5d1eeeb495")
 		)
@@ -9370,7 +8026,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "RS5")
+					(reference "RS4")
 					(unit 1)
 				)
 			)
@@ -9388,7 +8044,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdd22b2d-4024-43ab-90ca-3284eeff09f8")
-		(property "Reference" "U7"
+		(property "Reference" "U5"
 			(at 224.3933 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9410,7 +8066,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm_ThermalVias"
+		(property "Footprint" "Package_DFN_QFN:VQFN-28-1EP_5x5mm_P0.5mm_EP3.7x3.7mm"
 			(at 219.71 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -9434,6 +8090,28 @@
 		)
 		(property "Description" "2-phase stepper motor driver, 256 µSteps, 2.8A peak, 2.0A RMS, VS = 4.75..29V, STEP/DIR and UART interface, VQFN-28"
 			(at 219.71 137.414 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Indicator" ""
+			(at 219.71 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" ""
+			(at 219.71 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9533,91 +8211,7 @@
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "U7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Potentiometer_Small")
-		(at 107.95 88.9 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fe15cfbd-cfd3-4490-ab7c-3a57c90c2690")
-		(property "Reference" "RV4"
-			(at 110.49 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "20k"
-			(at 110.49 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Potentiometer_SMD:Potentiometer_Bourns_TC33X_Vertical"
-			(at 107.95 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 107.95 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Potentiometer"
-			(at 107.95 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "35ea5d66-4903-4e23-bf70-81d4a796149d")
-		)
-		(pin "2"
-			(uuid "348d5857-a4b8-4d21-b6a7-564b8a6a25c4")
-		)
-		(pin "3"
-			(uuid "5adfc000-ce0f-4662-bf51-cb4fc72589d2")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/f6ff8bef-d1e7-486e-9407-0d9ee3482ae3"
-					(reference "RV4")
+					(reference "U5")
 					(unit 1)
 				)
 			)
