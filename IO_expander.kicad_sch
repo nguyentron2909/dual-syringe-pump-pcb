@@ -1207,12 +1207,6 @@
 		(uuid "0424f218-ea80-47ae-b6a1-52c6eedc72d7")
 	)
 	(junction
-		(at 63.5 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2620ee2c-184c-470a-9b94-e262a739597f")
-	)
-	(junction
 		(at 40.64 49.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1237,12 +1231,6 @@
 		(uuid "9bfc5d3c-0aa3-4f22-bc14-6f1902aa3d63")
 	)
 	(junction
-		(at 63.5 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d87549eb-d3c4-451e-8f73-875ce3a10c5d")
-	)
-	(junction
 		(at 52.07 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1262,17 +1250,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 54.61) (xy 63.5 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "06b7497c-d41f-460c-b1b0-dcaf22ab7d73")
-	)
-	(wire
-		(pts
-			(xy 52.07 49.53) (xy 63.5 49.53)
+			(xy 52.07 49.53) (xy 73.66 49.53)
 		)
 		(stroke
 			(width 0)
@@ -1319,16 +1297,6 @@
 			(type default)
 		)
 		(uuid "3b533ccf-3466-4723-83eb-25a07b477304")
-	)
-	(wire
-		(pts
-			(xy 63.5 49.53) (xy 73.66 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ecc169a-a862-46e0-bef1-5a79e48a517c")
 	)
 	(wire
 		(pts
@@ -1502,7 +1470,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 54.61) (xy 73.66 54.61)
+			(xy 52.07 54.61) (xy 73.66 54.61)
 		)
 		(stroke
 			(width 0)
@@ -1582,120 +1550,6 @@
 			(justify right)
 		)
 		(uuid "db74f172-469b-4ecd-bcff-4fad6d4acc4f")
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 29.21 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1e8c23c0-d296-4a28-a621-08295a6f5143")
-		(property "Reference" "C43"
-			(at 32.004 51.308 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7uF"
-			(at 32.004 53.086 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 29.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 29.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 29.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Indicator" ""
-			(at 29.21 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rating" ""
-			(at 29.21 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 29.21 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f502d38e-b2ca-424a-a353-b0287e35c606")
-		)
-		(pin "2"
-			(uuid "c57937db-f4cb-46e9-a522-34c59034e1fb")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/138ed9b1-d1dd-47f5-ae53-d43fc69447d2"
-					(reference "C43")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "power:+3.3V")
@@ -2537,120 +2391,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 63.5 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a48b6b13-6504-4e9e-9be3-f8ed517d3f03")
-		(property "Reference" "C46"
-			(at 66.294 51.308 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7uF"
-			(at 66.294 53.086 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 63.5 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 63.5 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Indicator" ""
-			(at 63.5 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rating" ""
-			(at 63.5 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 63.5 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "21384b97-e3d4-451a-ba89-0959333d2d76")
-		)
-		(pin "2"
-			(uuid "fea82114-de81-4906-804d-4e2ef9060786")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/138ed9b1-d1dd-47f5-ae53-d43fc69447d2"
-					(reference "C46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Interface_Expansion:PCF8574T")
 		(at 96.52 101.6 0)
 		(unit 1)
@@ -3012,120 +2752,6 @@
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/138ed9b1-d1dd-47f5-ae53-d43fc69447d2"
 					(reference "#PWR094")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 73.66 52.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e4acd0f2-f56d-40a9-aef0-13def36990ac")
-		(property "Reference" "C47"
-			(at 76.454 51.308 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7uF"
-			(at 76.454 53.086 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 73.66 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 73.66 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Indicator" ""
-			(at 73.66 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rating" ""
-			(at 73.66 52.07 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 73.66 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c942d110-c3b7-4671-9cc8-296b12c3a2bd")
-		)
-		(pin "2"
-			(uuid "4c9f7c73-e6a3-45ea-a982-a30cea5a688c")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151/138ed9b1-d1dd-47f5-ae53-d43fc69447d2"
-					(reference "C47")
 					(unit 1)
 				)
 			)
