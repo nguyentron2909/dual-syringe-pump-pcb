@@ -1201,18 +1201,6 @@
 		(uuid "dc9e5faf-8d96-4c5d-ae09-e2371e358573")
 	)
 	(junction
-		(at 40.64 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0424f218-ea80-47ae-b6a1-52c6eedc72d7")
-	)
-	(junction
-		(at 40.64 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "331d3290-991d-4283-b68a-32d3224105cc")
-	)
-	(junction
 		(at 81.28 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1250,16 +1238,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 49.53) (xy 73.66 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08a8005e-ea8d-43f6-8726-5eae6cb6cb43")
-	)
-	(wire
-		(pts
 			(xy 81.28 104.14) (xy 81.28 106.68)
 		)
 		(stroke
@@ -1287,16 +1265,6 @@
 			(type default)
 		)
 		(uuid "26d0164d-02ae-4151-9b16-07c9af28f48a")
-	)
-	(wire
-		(pts
-			(xy 29.21 49.53) (xy 40.64 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b533ccf-3466-4723-83eb-25a07b477304")
 	)
 	(wire
 		(pts
@@ -1430,16 +1398,6 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 54.61) (xy 40.64 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0125c4c-5959-46d6-928b-f90f412a4c4b")
-	)
-	(wire
-		(pts
 			(xy 106.68 93.98) (xy 123.19 93.98)
 		)
 		(stroke
@@ -1467,16 +1425,6 @@
 			(type default)
 		)
 		(uuid "dd05c69f-287f-417c-906d-17e2d83419b8")
-	)
-	(wire
-		(pts
-			(xy 52.07 54.61) (xy 73.66 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd09422f-2a00-4922-8e95-c7278fa3e638")
 	)
 	(wire
 		(pts
@@ -2424,7 +2372,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
+		(property "Footprint" "dual_syringe_pump:NXP_SOT162-1_SO16W_Reflow"
 			(at 96.52 101.6 0)
 			(hide yes)
 			(show_name no)

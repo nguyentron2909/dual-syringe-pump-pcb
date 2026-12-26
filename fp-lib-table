@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "dual_syringe_pump") (type "KiCad") (uri "${KIPRJMOD}/dual_syringe_pump.pretty") (options "") (descr "Footprints checked against manufacturer land patterns"))
+)

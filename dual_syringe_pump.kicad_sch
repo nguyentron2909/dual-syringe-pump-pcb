@@ -1741,7 +1741,7 @@
 							)
 						)
 					)
-					(number "S1"
+					(number "SH"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5658,7 +5658,7 @@
 		)
 		(uuid "872c74ad-ca4e-4b00-aadf-041a57d9b4d3")
 	)
-	(text "7: EN1		40: EN2\n15: DIR1	38: DIR2\n16: STEP1	41: STEP2"
+	(text "7: EN1\t\t40: EN2\n15: DIR1\t38: DIR2\n16: STEP1\t41: STEP2"
 		(exclude_from_sim no)
 		(at -20.828 89.916 0)
 		(effects
@@ -5832,12 +5832,6 @@
 		(uuid "32ca2f2b-46cf-43d9-9a65-62294590fd10")
 	)
 	(junction
-		(at 31.75 187.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "35f95e56-c865-4b90-93db-628f399a776c")
-	)
-	(junction
 		(at 138.43 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5992,12 +5986,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed3d1463-3d2a-40a0-a2ed-fd9b39158f7b")
-	)
-	(junction
-		(at 143.51 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f1094efa-40ca-470f-b3c4-699408bb5a6a")
 	)
 	(junction
 		(at 130.81 115.57)
@@ -6584,16 +6572,6 @@
 			(type default)
 		)
 		(uuid "45be2e29-8df4-43ce-9b5e-6501d68fa5bf")
-	)
-	(wire
-		(pts
-			(xy 143.51 111.76) (xy 143.51 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47161e51-8014-4773-96ee-f25f578c23e8")
 	)
 	(wire
 		(pts
@@ -7357,7 +7335,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 113.03) (xy 143.51 115.57)
+			(xy 143.51 111.76) (xy 143.51 115.57)
 		)
 		(stroke
 			(width 0)
@@ -9676,7 +9654,7 @@
 		(pin "B5"
 			(uuid "155ac679-a9ac-47a3-8a5a-822becdfbb66")
 		)
-		(pin "S1"
+		(pin "SH"
 			(uuid "29c335a8-83d2-46f5-94fc-eecc8e07fc7b")
 		)
 		(pin "A6"
@@ -10287,7 +10265,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 31.75 187.96 180)
+		(at 196.85 114.3 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10296,9 +10274,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "37f507ff-1ed5-4bed-8c5f-fc382751d3e4")
-		(property "Reference" "#FLG01"
-			(at 31.75 189.865 0)
+		(uuid "35de7c0e-9562-4e54-a564-f555d93c18b8")
+		(property "Reference" "#FLG06"
+			(at 196.85 116.205 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10309,7 +10287,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 31.75 193.04 0)
+			(at 196.85 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10319,7 +10297,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 187.96 0)
+			(at 196.85 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10330,7 +10308,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 187.96 0)
+			(at 196.85 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10341,7 +10319,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 31.75 187.96 0)
+			(at 196.85 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10352,12 +10330,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "bdb1a99f-31d0-491d-8eb2-be29b280a716")
+			(uuid "a217a541-f6ea-4414-818e-0f9456813eeb")
 		)
 		(instances
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151"
-					(reference "#FLG01")
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -13035,85 +13013,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 143.51 113.03 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7984f16c-6154-4caa-aeb4-b3f8e8280f74")
-		(property "Reference" "#FLG02"
-			(at 145.415 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 147.32 113.0299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 143.51 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dbaed5a5-fe19-4199-bdb4-dee9154d15a1")
-		)
-		(instances
-			(project "dual_syringe_pump"
-				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 185.42 48.26 270)
 		(mirror x)
@@ -13342,6 +13241,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 209.55 135.89 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7ed518c8-94fb-472c-8c61-0062e395d1cd")
+		(property "Reference" "#FLG09"
+			(at 209.55 137.795 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 209.55 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 209.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a009ad40-927d-4c65-90a9-07faa3afe600")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151"
+					(reference "#FLG09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 95.25 148.59 270)
 		(unit 1)
@@ -13364,7 +13341,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "boot"
+		(property "Value" "reset"
 			(at 99.06 149.8599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13723,7 +13700,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "reset"
+		(property "Value" "boot"
 			(at 99.06 184.1499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14500,6 +14477,84 @@
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151"
 					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V0")
+		(at 196.85 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3313980-d192-424a-bdbb-a7586f0db731")
+		(property "Reference" "#PWR077"
+			(at 196.85 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_5V"
+			(at 196.85 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V0\""
+			(at 196.85 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d883445-9c03-41b3-a552-b936300682f7")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151"
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -16506,6 +16561,161 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 209.55 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e0033af3-b9c0-4af4-bff9-88fc8b5fc850")
+		(property "Reference" "#PWR074"
+			(at 209.55 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 209.55 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 209.55 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39f5c857-be7d-4f9a-986b-6fdac89bc0cd")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151"
+					(reference "#PWR074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 209.55 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e19cef67-f0b0-450d-9d48-16c1f3af9ad2")
+		(property "Reference" "#PWR079"
+			(at 209.55 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V_buck"
+			(at 209.55 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 209.55 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5597e4a-e92a-453f-bbd1-8bfee838049a")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 92.71 153.67 0)
 		(unit 1)
@@ -16884,7 +17094,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
+		(property "Footprint" "dual_syringe_pump:ESP32-S3-WROOM-1_Espressif_EP3x3"
 			(at 44.45 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -17460,6 +17670,84 @@
 			(project "dual_syringe_pump"
 				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 209.55 113.03 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f718d31c-887d-4ed4-be56-ba550001e4fa")
+		(property "Reference" "#FLG010"
+			(at 209.55 114.935 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 209.55 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 209.55 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43873472-e97b-4a14-8191-96c48b8194de")
+		)
+		(instances
+			(project "dual_syringe_pump"
+				(path "/ee5c52c4-f8da-4392-ab5f-47f422475151"
+					(reference "#FLG010")
 					(unit 1)
 				)
 			)

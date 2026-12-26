@@ -60,11 +60,11 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.3,
+          "min_clearance": 0.2,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 2,
-          "remove_islands": 1,
+          "remove_islands": 2,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 1.5
         }
@@ -291,6 +291,10 @@
       [
         "pin_not_driven|508000|825500|737e5334-ee8d-404f-a416-b80337dae7cb|00000000-0000-0000-0000-000000000000|/ee5c52c4-f8da-4392-ab5f-47f422475151|/ee5c52c4-f8da-4392-ab5f-47f422475151|",
         "this is an ADC reading thing, its OK, not a violation"
+      ],
+      [
+        "pin_to_pin|1460500|1193800|4d8826c0-62b9-40d1-a366-ea93c6ec2d87|2c310e84-19ef-4066-a945-f627e00ef323|/ee5c52c4-f8da-4392-ab5f-47f422475151|/ee5c52c4-f8da-4392-ab5f-47f422475151|/ee5c52c4-f8da-4392-ab5f-47f422475151",
+        "this is a control pin, not power"
       ]
     ],
     "meta": {
@@ -813,7 +817,7 @@
         "uuid": "ee5c52c4-f8da-4392-ab5f-47f422475151"
       }
     ],
-    "used_designators": "",
+    "used_designators": "C53-56",
     "variants": []
   },
   "sheets": [
